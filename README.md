@@ -16,7 +16,7 @@ hike to 1.50%) that this flow line beat.
 ## Run it
 
 ```sh
-python3 line.py
+python3 main.py
 ```
 
 ---
